@@ -1,0 +1,1 @@
+copy /a Create*.sql + Add*.sql + Update*.sql + Delete*.sql + Get*.sql script.sql
